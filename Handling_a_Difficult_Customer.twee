@@ -1,0 +1,267 @@
+:: StoryTitle
+Handling a Difficult Customer
+
+:: StoryData
+{
+  "ifid": "8CD5E7B3-2A33-4E08-A91E-62E2C119395C",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Start",
+  "zoom": 0.8
+}
+
+:: Story Stylesheet [stylesheet]
+html,body{background:#10283f;color:#f5f3ee;font-family:Arial,sans-serif}tw-story{max-width:820px;margin:auto;padding:4vw;line-height:1.55;font-size:1.15rem}tw-passage{padding:28px;background:#173b4c;border:1px solid #57717a;border-radius:16px}h1,h2{color:#f5f3ee;line-height:1.2}tw-link{display:block;color:#f5f3ee;background:#116968;border:2px solid #76c5b9;padding:14px 18px;margin:12px 0;border-radius:8px;text-decoration:none}tw-link:hover,tw-link:focus-visible{color:#10283f;background:#d4af37;outline:3px solid #f5f3ee;outline-offset:3px}a{color:#f5d372}.brand{color:#f1cf69;font-size:.78rem;letter-spacing:.12em;font-weight:bold}.eyebrow{color:#edcc6d;font-size:.9rem;font-weight:bold}blockquote{background:#f5f3ee;color:#10283f;padding:18px 22px;margin:18px 0;border-left:6px solid #d4af37}tw-sidebar{color:#f5f3ee}.callout{background:#204f5b;padding:15px;border-left:4px solid #d4af37}
+
+:: Start {"position": "440,50", "size": "100,100"}
+(set: $score to 0, $points1 to 0, $points2 to 0, $points3 to 0, $choice1 to "", $choice2 to "", $choice3 to "")
+<div class="brand">IDESIGN BY MP | THE LEARNING LAB</div>
+# Handling a Difficult Customer
+''Practice empathy, active listening and customer-focused decision-making.''
+
+You are a customer service representative assisting a customer who has contacted the company multiple times about a billing issue.
+
+Make three decisions. Each earns 0–2 points. You will receive feedback after every decision and a performance summary at the end.
+
+## Learning objectives
+* Select an empathetic opening response to an upset customer.
+* Choose an appropriate verification and investigation step before committing to a resolution.
+* Communicate realistic next steps, document the issue and confirm understanding.
+
+Estimated time: 5–7 minutes. This is a fictional practice scenario; company policies may differ.
+
+[[Begin scenario->Decision 1]]
+
+:: Decision 1 {"position": "440,240", "size": "100,100"}
+<div class="brand">IDESIGN BY MP | DECISION 1 OF 3</div>
+# Listen and acknowledge
+
+<blockquote>I’ve called three times, and nobody has fixed my problem!</blockquote>
+The customer is upset about a recurring billing issue. Your first response will influence whether they feel heard.
+
+What would you do?
+
+[[A. Immediately explain the company policy.->Feedback 1A]]
+[[B. Acknowledge the frustration and ask clarifying questions.->Feedback 1B]]
+[[C. Transfer the customer without further investigation.->Feedback 1C]]
+
+
+:: Feedback 1A {"position": "100,385", "size": "100,100"}
+(set: $choice1 to "A", $points1 to 1, $reaction1 to "The customer says, “I understand the policy, but I still need someone to fix this.”")
+(set: $score to $points1 + $points2 + $points3)
+<div class="brand">IDESIGN BY MP | FEEDBACK 1 OF 3</div>
+# Partially effective
+
+''Your response:'' Immediately explain the company policy.
+
+<div class="callout">Points earned: 1 / 2</div>
+
+Policy information may be relevant, but leading with rules may make the customer feel dismissed. Acknowledge the frustration first.
+
+<blockquote>The customer says, “I understand the policy, but I still need someone to fix this.”</blockquote>
+
+Running score: (print: $score) / 6
+
+[[Continue->Decision 2]]
+
+:: Feedback 1B {"position": "440,385", "size": "100,100"}
+(set: $choice1 to "B", $points1 to 2, $reaction1 to "The customer relaxes slightly and explains the duplicate charge.")
+(set: $score to $points1 + $points2 + $points3)
+<div class="brand">IDESIGN BY MP | FEEDBACK 1 OF 3</div>
+# Effective
+
+''Your response:'' Acknowledge the frustration and ask clarifying questions.
+
+<div class="callout">Points earned: 2 / 2</div>
+
+You validate the customer’s experience and invite them to explain what happened. This creates a clearer path toward resolution.
+
+<blockquote>The customer relaxes slightly and explains the duplicate charge.</blockquote>
+
+Running score: (print: $score) / 6
+
+[[Continue->Decision 2]]
+
+:: Feedback 1C {"position": "780,385", "size": "100,100"}
+(set: $choice1 to "C", $points1 to 0, $reaction1 to "The customer replies, “Please don’t transfer me again. Can you help?”")
+(set: $score to $points1 + $points2 + $points3)
+<div class="brand">IDESIGN BY MP | FEEDBACK 1 OF 3</div>
+# Needs improvement
+
+''Your response:'' Transfer the customer without further investigation.
+
+<div class="callout">Points earned: 0 / 2</div>
+
+An immediate transfer may add another handoff and increase frustration. First establish the issue and whether you can help.
+
+<blockquote>The customer replies, “Please don’t transfer me again. Can you help?”</blockquote>
+
+Running score: (print: $score) / 6
+
+[[Continue->Decision 2]]
+
+:: Decision 2 {"position": "440,605", "size": "100,100"}
+<div class="brand">IDESIGN BY MP | DECISION 2 OF 3</div>
+# Investigate and take ownership
+<div class="callout">Previous consequence: (print: $reaction1)</div>
+
+<blockquote>I think I was charged twice, but no one has explained why.</blockquote>
+The customer wants an explanation. You can review available information, verify relevant details and determine the appropriate next step.
+
+What would you do?
+
+[[A. Verify the account and review the billing history before explaining the options.->Feedback 2A]]
+[[B. Promise that the duplicate charge will be refunded immediately.->Feedback 2B]]
+[[C. Tell the customer to check their statement again, then contact you later.->Feedback 2C]]
+
+
+:: Feedback 2A {"position": "100,750", "size": "100,100"}
+(set: $choice2 to "A", $points2 to 2, $reaction2 to "Your review identifies two entries requiring further clarification.")
+(set: $score to $points1 + $points2 + $points3)
+<div class="brand">IDESIGN BY MP | FEEDBACK 2 OF 3</div>
+# Effective
+
+''Your response:'' Verify the account and review the billing history before explaining the options.
+
+<div class="callout">Points earned: 2 / 2</div>
+
+You protect the customer’s information, identify the facts and avoid making unsupported promises.
+
+<blockquote>Your review identifies two entries requiring further clarification.</blockquote>
+
+Running score: (print: $score) / 6
+
+[[Continue->Decision 3]]
+
+:: Feedback 2B {"position": "440,750", "size": "100,100"}
+(set: $choice2 to "B", $points2 to 0, $reaction2 to "The customer asks when the promised refund will arrive.")
+(set: $score to $points1 + $points2 + $points3)
+<div class="brand">IDESIGN BY MP | FEEDBACK 2 OF 3</div>
+# Needs improvement
+
+''Your response:'' Promise that the duplicate charge will be refunded immediately.
+
+<div class="callout">Points earned: 0 / 2</div>
+
+A promise without verification may create unrealistic expectations. Explain what you can verify and what requires additional review.
+
+<blockquote>The customer asks when the promised refund will arrive.</blockquote>
+
+Running score: (print: $score) / 6
+
+[[Continue->Decision 3]]
+
+:: Feedback 2C {"position": "780,750", "size": "100,100"}
+(set: $choice2 to "C", $points2 to 1, $reaction2 to "The customer says they already checked and still need help.")
+(set: $score to $points1 + $points2 + $points3)
+<div class="brand">IDESIGN BY MP | FEEDBACK 2 OF 3</div>
+# Partially effective
+
+''Your response:'' Tell the customer to check their statement again, then contact you later.
+
+<div class="callout">Points earned: 1 / 2</div>
+
+A statement can be useful evidence, but asking the customer to start over misses an opportunity to take ownership.
+
+<blockquote>The customer says they already checked and still need help.</blockquote>
+
+Running score: (print: $score) / 6
+
+[[Continue->Decision 3]]
+
+:: Decision 3 {"position": "440,970", "size": "100,100"}
+<div class="brand">IDESIGN BY MP | DECISION 3 OF 3</div>
+# Set expectations and close
+<div class="callout">Previous consequence: (print: $reaction2)</div>
+
+<blockquote>What happens next? I don’t want to call back again.</blockquote>
+You cannot confirm the final adjustment until the billing issue has been reviewed. Provide a reliable next step without overpromising.
+
+What would you do?
+
+[[A. Tell the customer the issue is fixed, even though the review is incomplete.->Feedback 3A]]
+[[B. Explain what you verified and outline the next step, but do not confirm follow-up details.->Feedback 3B]]
+[[C. Summarize the facts, explain the review process, document the issue and confirm follow-up expectations.->Feedback 3C]]
+
+
+:: Feedback 3A {"position": "100,1115", "size": "100,100"}
+(set: $choice3 to "A", $points3 to 0, $reaction3 to "The customer could be surprised if the charge remains.")
+(set: $score to $points1 + $points2 + $points3)
+<div class="brand">IDESIGN BY MP | FEEDBACK 3 OF 3</div>
+# Needs improvement
+
+''Your response:'' Tell the customer the issue is fixed, even though the review is incomplete.
+
+<div class="callout">Points earned: 0 / 2</div>
+
+An inaccurate conclusion damages trust. Be transparent about what remains unresolved.
+
+<blockquote>The customer could be surprised if the charge remains.</blockquote>
+
+Running score: (print: $score) / 6
+
+[[Continue->Results]]
+
+:: Feedback 3B {"position": "440,1115", "size": "100,100"}
+(set: $choice3 to "B", $points3 to 1, $reaction3 to "The customer understands the issue but is uncertain about the next contact.")
+(set: $score to $points1 + $points2 + $points3)
+<div class="brand">IDESIGN BY MP | FEEDBACK 3 OF 3</div>
+# Partially effective
+
+''Your response:'' Explain what you verified and outline the next step, but do not confirm follow-up details.
+
+<div class="callout">Points earned: 1 / 2</div>
+
+A summary is useful. Confirm the documented follow-up process and how the customer will receive an update.
+
+<blockquote>The customer understands the issue but is uncertain about the next contact.</blockquote>
+
+Running score: (print: $score) / 6
+
+[[Continue->Results]]
+
+:: Feedback 3C {"position": "780,1115", "size": "100,100"}
+(set: $choice3 to "C", $points3 to 2, $reaction3 to "The customer understands the plan and knows what to expect.")
+(set: $score to $points1 + $points2 + $points3)
+<div class="brand">IDESIGN BY MP | FEEDBACK 3 OF 3</div>
+# Effective
+
+''Your response:'' Summarize the facts, explain the review process, document the issue and confirm follow-up expectations.
+
+<div class="callout">Points earned: 2 / 2</div>
+
+You combine transparency, ownership and a realistic next step. Check that the customer understands before ending the conversation.
+
+<blockquote>The customer understands the plan and knows what to expect.</blockquote>
+
+Running score: (print: $score) / 6
+
+[[Continue->Results]]
+
+:: Results {"position": "440,1410", "size": "100,100"}
+<div class="brand">IDESIGN BY MP | PERFORMANCE SUMMARY</div>
+# Your results
+''Total score:'' (print: $score) / 6
+
+(if: $score is 6)[## Excellent
+You selected the most effective response at all three decision points.]
+(else-if: $score >= 4)[## Developing proficiency
+You demonstrated several effective techniques. Review the feedback for opportunities to improve.]
+(else:)[## Additional practice recommended
+Review the feedback and try again.]
+
+|review>[
+''Decision 1 — Empathy and listening:'' (print: $points1) / 2 (choice (print: $choice1))
+
+''Decision 2 — Investigation and ownership:'' (print: $points2) / 2 (choice (print: $choice2))
+
+''Decision 3 — Follow-up and communication:'' (print: $points3) / 2 (choice (print: $choice3))
+]
+
+## Reflection
+What would you do differently next time? How could you acknowledge frustration without making a promise you cannot keep?
+
+This score is practice feedback, not evidence of actual workplace performance.
+
+[[Restart and retake->Start]]
+
